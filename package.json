@@ -1,0 +1,41 @@
+{
+  "name": "@wesdb123/loopguard",
+  "version": "0.1.0",
+  "description": "Budget kill-switch for autonomous Claude Code loops. Set a cap; loopguard stops the run before the bill does.",
+  "bin": {
+    "loopguard": "loopguard.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "loopguard.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "claude-code",
+    "claude",
+    "cost",
+    "budget",
+    "token-usage",
+    "cli",
+    "ai",
+    "agent",
+    "guardrail"
+  ],
+  "license": "MIT",
+  "author": "wesdb123",
+  "homepage": "https://github.com/wesdb123/loopguard#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wesdb123/loopguard.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wesdb123/loopguard/issues"
+  }
+}

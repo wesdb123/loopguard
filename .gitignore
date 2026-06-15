@@ -1,0 +1,17 @@
+# Local Claude Code session config (machine-specific, not for the repo)
+.claude/
+
+# Dependencies
+node_modules/
+
+# loopguard runtime data — should never live in the repo. These are written to
+# the user's home folder (~/.loopguard) at runtime; this guards against an
+# accidental copy ending up here.
+.loopguard/
+usage.jsonl
+*.session.json
+state/
+
+# OS noise
+.DS_Store
+Thumbs.db
